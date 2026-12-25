@@ -17,7 +17,7 @@ This course focused on how AI models work under the hood, how phrasing shapes ou
 ## Key Takeaways
 
 * **Word-Driven Behavior & Logic**: AI responses depend heavily on the exact words and logical operators used in a prompt (for example, `AND` and `OR` to narrow, combine, or broaden results).
-* **AI as a Co-Pilot**: AI is designed to guide, explain, and assist—not replace critical thinking or do all the work for you.
+* **AI as a Co-Pilot**: AI is designed to guide, explain, and assist,not replace critical thinking or do all the work for you.
 * **Model Training**: AI outputs are shaped by how models are trained on data and patterns, which explains both their capabilities and their blind spots.
 * **Verification First**: Not everything AI generates is accurate. Treat outputs as drafts that must be fact-checked and confirmed before relying on them.
 
